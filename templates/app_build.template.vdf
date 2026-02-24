@@ -1,0 +1,12 @@
+"AppBuild"
+{
+    "AppID" "__APP_ID__"
+    "Desc" "__DESC__"
+    "Preview" "__PREVIEW__"
+    "BuildOutput" "__BUILD_OUTPUT__"
+__SET_LIVE_BLOCK__
+    "Depots"
+    {
+__DEPOT_BLOCKS__
+    }
+}

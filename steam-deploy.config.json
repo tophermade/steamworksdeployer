@@ -1,0 +1,28 @@
+{
+  "steam_username": "",
+  "steam_password": "",
+  "app_id": 1000,
+  "build_description": "default build description",
+  "set_live": "",
+  "preview": false,
+  "content_root": ".",
+  "build_output": ".steam-deploy/build_output",
+  "depots": [
+    {
+      "name": "windows",
+      "depot_id": 1001,
+      "local_path": "windows/*",
+      "depot_path": ".",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "name": "linux",
+      "depot_id": 1002,
+      "local_path": "linux/*",
+      "depot_path": ".",
+      "recursive": true,
+      "exclude": []
+    }
+  ]
+}

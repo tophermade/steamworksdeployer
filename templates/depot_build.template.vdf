@@ -1,0 +1,12 @@
+"DepotBuildConfig"
+{
+    "DepotID" "__DEPOT_ID__"
+    "ContentRoot" "__CONTENT_ROOT__"
+    "FileMapping"
+    {
+        "LocalPath" "__LOCAL_PATH__"
+        "DepotPath" "__DEPOT_PATH__"
+        "recursive" "__RECURSIVE__"
+    }
+__EXCLUDE_BLOCKS__
+}
